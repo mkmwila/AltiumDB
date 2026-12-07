@@ -1,0 +1,18 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.py[cod]
+.vscode/
+.mcp.json
+
+DigiKey Categories.csv
+DigiKey Categories.json
+Altium_DbLib_Manager_Source.zip
+bulk-edit-preview.sql
+MASTER_PROMPT.md
+inspect_db.py
+inspect_excelitas.py
+STM32*_ad26_symbol_wizard.csv
+stm32_ad26_pin_functions.csv
+pins/
